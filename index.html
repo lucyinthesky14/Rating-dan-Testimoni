@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Penilaian & Testimoni</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; background-color: #f4f4f9; }
+        .form-container { max-width: 500px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        label { display: block; margin-top: 15px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+        button { margin-top: 20px; width: 100%; padding: 10px; background-color: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #218838; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Form Penilaian Pengajar</h2>
+    <form action="#" method="POST">
+        <label for="nama_siswa">Nama Siswa:</label>
+        <input type="text" id="nama_siswa" name="nama_siswa" required>
+
+        <label for="pengajar">Nama Pengajar:</label>
+        <input type="text" id="pengajar" name="pengajar" required>
+
+        <label for="rating">Rating (1-5):</label>
+        <select id="rating" name="rating">
+            <option value="5">5 - Sangat Puas</option>
+            <option value="4">4 - Puas</option>
+            <option value="3">3 - Cukup</option>
+            <option value="2">2 - Kurang</option>
+            <option value="1">1 - Sangat Kurang</option>
+        </select>
+
+        <label for="rapor">Hasil Rapor/Nilai:</label>
+        <input type="text" id="rapor" name="rapor" placeholder="Contoh: 90 / A">
+
+        <label for="testimoni">Testimoni:</label>
+        <textarea id="testimoni" name="testimoni" rows="4" placeholder="Ceritakan pengalaman belajar Anda..."></textarea>
+
+        <button type="submit">Kirim Penilaian</button>
+    </form>
+</div>
+
+</body>
+</html>
